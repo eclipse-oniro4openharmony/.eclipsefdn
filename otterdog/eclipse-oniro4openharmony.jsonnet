@@ -550,5 +550,13 @@ orgs.newOrg('oniro.oniro4openharmony', 'eclipse-oniro4openharmony') {
       description: "Reusable GitHub workflow that builds an Oniro/OpenHarmony app from source and publishes it to the Oniro App Store",
       homepage: "",
     },
+    orgs.newRepo('oniro-nlp') {
+      allow_auto_merge: true,
+      allow_squash_merge: false,
+      allow_update_branch: false,
+      default_branch: "main",
+      description: "Network location provider for OpenHarmony: estimates the position from nearby WiFi access points and the IP address through BeaconDB",
+      homepage: "",
+    },
   ],
 }
