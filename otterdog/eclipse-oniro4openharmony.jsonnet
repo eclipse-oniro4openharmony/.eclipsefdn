@@ -558,5 +558,15 @@ orgs.newOrg('oniro.oniro4openharmony', 'eclipse-oniro4openharmony') {
       description: "Network location provider for OpenHarmony: estimates the position from nearby WiFi access points and the IP address through BeaconDB",
       homepage: "",
     },
+    orgs.newRepo('window_scene_board') {
+      allow_auto_merge: true,
+      allow_squash_merge: false,
+      allow_update_branch: false,
+      default_branch: "OpenHarmony-7.0-Release",
+      description: "Fork of the OpenHarmony SceneBoard (launcher, status bar, control center and window management UI) with the Oniro changes",
+      homepage: "",
+      forked_repository: "eclipse-oniro-mirrors/window_scene_board",
+      fork_default_branch_only: false,
+    },
   ],
 }
